@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.silu {
+    width: 100%;
+}
+
+.milu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Important part */
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.image-container img {
+    height: 400px;
+    width: auto;
+}
+
+/* Text on image */
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    
+    background: rgba(0, 0, 0, 0.5); /* optional dark background */
+    padding: 10px 20px;
+    border-radius: 10px;
+}
